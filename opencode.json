@@ -1,0 +1,13 @@
+{
+  "ignore": [
+    "**/__pycache__/**",
+    "*.pyc",
+    "*.pyo",
+    "*.pyd",
+    "*.log",
+    "*.bak",
+    "*.csv.bak",
+    "hasil/temp_chart.png",
+    "node_modules/**"
+  ]
+}

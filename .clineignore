@@ -1,0 +1,22 @@
+# Environment & cache Python
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+
+# Database & file data besar
+*.db
+*.sqlite
+*.sqlite3
+*.csv
+*.xlsx
+*.json
+*.log
+
+# Git & IDE
+.git/
+.vscode/
+dist/
+build/

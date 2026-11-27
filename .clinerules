@@ -1,0 +1,25 @@
+# Project Rules & AI Coding Guardrails (Python & SQLite)
+
+## 1. Prinsip Utama (Anti-Asal-Tambal & Anti-Halu)
+- **Baca Konteks Dulu:** Sebelum menulis atau mengubah kode, selalu baca file yang relevan serta `PRD.md` dan `HANDOFF.md` (jika ada) untuk memahami alur sistem secara utuh.
+- **Dilarang Mengubah Kode Stabil Tanpa Izin:** Jangan menyentuh, menghapus, atau me-refactor fungsi, kelas, maupun logika yang sudah berjalan normal jika tidak diminta secara eksplisit dalam tugas saat ini.
+- **Perubahan Minimal & Terarah:** Lakukan modifikasi sekecil dan sepresisi mungkin hanya pada bagian yang berkaitan langsung dengan fitur atau bug yang sedang dikerjakan.
+- **Dilarang Mengarang Library/Fungsi:** Gunakan library standar Python dan package yang sudah terpasang di `.venv`. Jangan menambahkan dependency eksternal baru tanpa menjelaskan alasannya dan mendapat persetujuan user.
+
+## 2. Alur Kerja Wajib (Plan -> Diff -> Verify -> Hand-off)
+- **Jelaskan Rencana Sebelum Eksekusi:** Setiap kali menerima tugas atau menemukan bug, jelaskan dulu akar penyebab masalah dan daftar file/fungsi yang akan diubah sebelum menerapkan edit kode.
+- **Jalankan Verifikasi Mandiri:** Setelah selesai mengedit kode, jalankan unit test (`python -m unittest`) atau skrip pengujian di terminal `.venv` untuk memastikan tidak ada regresi atau error baru.
+- **Update Catatan Progres:** Jika user meminta checkpoint atau mengakhiri sesi fitur, perbarui `HANDOFF.md` dengan ringkasan perubahan, file yang disentuh, status tes, dan langkah berikutnya.
+
+## 3. Standar Teknis Python (Modular & Bersih)
+- **Arsitektur Modular:** Pisahkan tanggung jawab kode dengan jelas (misalnya: pemisahan antara layer UI/GUI, logika bisnis, akses database SQLite, dan integrasi AI/API). Jangan menumpuk semua kode ke dalam satu file raksasa.
+- **Konvensi & Keamanan Kode:**
+  - Gunakan *type hints* dan *docstring* singkat pada fungsi baru atau yang dimodifikasi.
+  - Tangani error (`try-except`) secara spesifik dan informatif; hindari `except: pass` yang menyembunyikan bug.
+  - Jangan pernah menulis API key atau kredensial secara *hardcode* di dalam kode; selalu muat melalui environment variables (`.env` dengan `python-dotenv`).
+- **Lingkungan Windows & Virtual Environment:** Pastikan seluruh perintah terminal dijalankan menggunakan Python dari environment `.venv` proyek dan gunakan `pathlib.Path` untuk manajemen path file agar aman di Windows.
+
+## 4. Standar Database SQLite (Anti-Corrupt & Aman)
+- **Parameterized Queries Wajib:** Selalu gunakan placeholder (`?` atau `:param`) untuk setiap query SQLite guna mencegah SQL injection dan error karakter khusus. Dilarang keras memakai string formatting (`f-string` atau `+`) untuk memasukkan nilai ke query SQL.
+- **Manajemen Koneksi & Transaksi:** Gunakan context manager (`with sqlite3.connect(...) as conn:`) agar koneksi selalu tertutup rapi dan transaksi ter-commit atau ter-rollback otomatis saat terjadi error.
+- **Perlindungan Skema & Data:** Dilarang menghapus tabel (`DROP TABLE`), menghapus kolom, atau mengubah struktur skema database SQLite tanpa konfirmasi eksplisit dari user terlebih dahulu. Buat skrip migrasi aman (`CREATE TABLE IF NOT EXISTS`) dan selalu siapkan backup sebelum perubahan struktur tabel.

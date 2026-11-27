@@ -1,0 +1,14 @@
+[DOKUMEN_SOP_01] PANDUAN PENANGANAN OBESITAS KEMENKES RI
+- Definisi Obesitas: Indeks Massa Tubuh (BMI) >= 27.0 (Standar Asia-Pasifik).
+- Target Defisit Kalori: 500 - 750 kkal/hari dari kebutuhan harian total.
+- Rekomendasi Olahraga: Latihan aerobik intensitas sedang 150 menit per minggu.
+- Asupan Cairan: Minimal 2.5 hingga 3 Liter air putih per hari.
+
+[DOKUMEN_SOP_02] STANDAR KONSULTASI UNDERWEIGHT / KURUS WHO
+- Definisi Kurus: Indeks Massa Tubuh (BMI) < 18.5.
+- Target Surplus Kalori: Tambahkan 300 - 500 kkal/hari.
+- Asupan Nutrisi: Utamakan protein tinggi (1.2 - 1.6 gram per kg berat badan) dan karbohidrat kompleks.
+
+[DOKUMEN_SOP_03] HYPERTENSION & BLOOD PRESSURE GUIDE
+- Tekanan Darah Normal: Sistole < 120 mmHg dan Diastole < 80 mmHg.
+- Hipertensi Derajat 1: Sistole 130-139 mmHg atau Diastole 80-89 mmHg. Batasi asupan natrium/garam maksimal 2.000 mg/hari (setara 1 sendok teh garam dapur).

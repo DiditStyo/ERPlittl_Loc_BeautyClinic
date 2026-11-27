@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+venv/
+.env
+
+# Project specific
+*.csv
+hasil/
+logs/
+recover.py
+recover2.py
+recover3.py
+recover4.py
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+NTUSER.DAT*
